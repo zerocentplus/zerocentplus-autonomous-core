@@ -1,0 +1,31 @@
+{
+  "cycles": 1,
+  "best_topics": [
+    "Solana rent optimization",
+    "Browser reflex mini-games",
+    "EVM gas fee trackers",
+    "Post-quantum cryptography"
+  ],
+  "posted_urls": [
+    "https://github.com/aeyakovenko/percolator-lean/issues/251",
+    "https://github.com/aeyakovenko/percolator-lean/issues/247",
+    "https://github.com/post-quantum-reserve/core/issues/105",
+    "https://dev.to/danioill/let-the-code-decide-let-the-llm-explain-building-a-3-second-rug-check-for-solana-tokens-193j",
+    "https://dev.to/mennojohan/18m-of-14m-in-solana-long-tail-pools-is-sitting-idle-1ip",
+    "https://dev.to/charliewonders/logging-tokens-at-birth-how-i-built-a-forecast-for-new-solana-tokens-on-coingeckos-onchain-data-34jl",
+    "https://github.com/pubgg0662-design/Game-Zone/issues/1",
+    "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/issues/50",
+    "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/issues/35",
+    "https://dev.to/attacomsian/10-best-arc-browser-alternatives-for-mac-2026-1ilh",
+    "https://dev.to/smeyye_yldz/7-free-one-click-audits-you-can-run-on-any-page-from-your-browser-5d3l",
+    "https://dev.to/alapha888/three-awesome-list-merges-in-one-day-and-what-the-pending-ones-taught-me-5g7n",
+    "https://gamingskilltest.com/en",
+    "https://github.com/CryptoGeadas/stablecoin-rails-monitor/issues/1",
+    "https://github.com/FReak4L/cpg/issues/23",
+    "https://github.com/0xRayAI/xray/issues/1082",
+    "https://dev.to/bkcnetwork/email-code-in-keys-stay-put-how-bkc-nex-handles-sign-in-and-the-evm-compatible-chain-behind-it-ia8",
+    "https://dev.to/bkcnetwork/no-password-no-extension-a-developers-walkthrough-of-the-bkc-nex-email-wallet-plus-the-evm-2kd6",
+    "https://dev.to/fonecc/solidity-architecture-essentials-interfaces-access-modifiers-and-indexed-event-design-5gmn"
+  ],
+  "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
+}
