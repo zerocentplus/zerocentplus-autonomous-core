@@ -22,7 +22,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_PAT: ${{ secrets.GH_PAT }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python core_engine.py
+                run: |
+          python core_engine.py
+          python indexnow_pinger.py
+
       - name: Commit Self-Learned Memory & Logs
         run: |
           git config --local user.email "action@github.com"
