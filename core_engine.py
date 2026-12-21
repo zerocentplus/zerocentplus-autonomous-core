@@ -222,7 +222,7 @@ f"End with complete punctuation."
 )
 reply = call_gemini(prompt)
 if not reply:
-continue
+    continue
 status = f"Prepared ({platform})"
 if platform == "GitHub" and "/issues/" in link and live_posts < 2:
 if auto_publish_github(link, reply):
