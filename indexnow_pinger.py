@@ -5,7 +5,8 @@ HOST = "smart-deal-arcade-hub." + "vercel.app"
 URLS = [
     f"https://{HOST}/",
     "https://zerocentplus-horizon." + "vercel.app/",
-    "https://solana-reclaimer." + "vercel.app/"
+    "https://solana-reclaimer." + "vercel.app/",
+    "https://zerocentplus-global-hub." + "vercel.app/"
 ]
 
 payload = {
