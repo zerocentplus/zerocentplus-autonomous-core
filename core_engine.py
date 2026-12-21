@@ -206,7 +206,7 @@ def main():
     actions_log = []
     live_posts = 0
 
-    for idx, topic in enumerate(mem["best_topics"][:3]):
+    for idx, topic in enumerate(mem["best_topics"][:4]):
         target_app = ECOSYSTEM_TARGETS[idx % len(ECOSYSTEM_TARGETS)]
         for platform, link, title in scan_global_60_sources(topic):
             if link in mem["posted_urls"]:
@@ -218,33 +218,39 @@ def main():
                 f"Strategy: {mem['strategy_notes']}. Human rules: {fb}. "
                 f"Write a concise, genuinely useful 2-3 sentence technical insight and naturally share our free live tool "
                 f"{target_app['name']} ({target_app['url']}) which offers {target_app['focus']}. "
-f"End with complete punctuation."
-)
-reply = call_gemini(prompt)
-if not reply:
-    continue
-status = f"Prepared ({platform})"
-if platform == "GitHub" and "/issues/" in link and live_posts < 2:
-if auto_publish_github(link, reply):
-live_posts += 1
-status = "AUTO-PUBLISHED LIVE (GitHub)"
-actions_log.append(f"[{status}] {title}\nURL: {link}\nReply:\n{reply}\n")
-if len(actions_log) >= 8:
-break
-summary_text = f"Cycle #{mem['cycles']} completed at {now} across {len(GLOBAL_60_PLATFORMS)} registered platforms. Live posts: {live_posts}, Opportunities: {len(actions_log)}."
-self_evolve_strategy(mem, fb, summary_text)
-save_memory(mem)
-report = (
-f"ZeroCentPlus Autonomous 60+ Global Engine — Cycle #{mem['cycles']} ({now})\n"
-f"Active Platform Registry: {len(GLOBAL_60_PLATFORMS)} Global Hubs\n"
-f"Updated Self-Learned Strategy: {mem['strategy_notes']}\n"
-f"Next Cycle Keywords: {', '.join(mem['best_topics'])}\n"
-f"Live Auto-Published: {live_posts} | Total Generated: {len(actions_log)}\n"
-+ "=" * 55 + "\n\n"
-+ ("\n".join(actions_log) if actions_log else "No new matching threads this cycle; strategy evolved for next run.")
-)
-with open("AUTONOMOUS_LOG.md", "w", encoding="utf-8") as f:
-f.write(report)
-send_report(f"Autonomous 60+ Core Cycle #{mem['cycles']}: {live_posts} Live | {len(actions_log)} Leads", report)
-if name == "main":
-main()
+                f"End with complete punctuation."
+            )
+            reply = call_gemini(prompt)
+            if not reply:
+                continue
+
+            status = f"Prepared ({platform})"
+            if platform == "GitHub" and "/issues/" in link and live_posts < 2:
+                if auto_publish_github(link, reply):
+                    live_posts += 1
+                    status = "AUTO-PUBLISHED LIVE (GitHub)"
+
+            actions_log.append(f"[{status}] {title}\nURL: {link}\nReply:\n{reply}\n")
+            if len(actions_log) >= 10:
+                break
+
+    summary_text = f"Cycle #{mem['cycles']} completed at {now}. Live posts: {live_posts}, Opportunities: {len(actions_log)}."
+    self_evolve_strategy(mem, fb, summary_text)
+    save_memory(mem)
+
+    report = (
+        f"ZeroCentPlus Autonomous Engine — Cycle #{mem['cycles']} ({now})\n"
+        f"Updated Self-Learned Strategy: {mem['strategy_notes']}\n"
+        f"Next Cycle Keywords: {', '.join(mem['best_topics'])}\n"
+        f"Live Auto-Published: {live_posts} | Total Generated: {len(actions_log)}\n"
+        + "=" * 55 + "\n\n"
+        + ("\n".join(actions_log) if actions_log else "No new matching threads this cycle; strategy evolved for next run.")
+    )
+
+    with open("AUTONOMOUS_LOG.md", "w", encoding="utf-8") as f:
+        f.write(report)
+
+    send_report(f"Autonomous Core Cycle #{mem['cycles']}: {live_posts} Live | {len(actions_log)} Leads", report)
+
+if __name__ == "__main__":
+    main()
