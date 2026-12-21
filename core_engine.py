@@ -15,6 +15,40 @@ GH_TOKEN = os.environ.get("GH_PAT", "").strip()
 
 MEMORY_FILE = "autonomous_memory.json"
 FEEDBACK_FILE = "feedback.md"
+ECOSYSTEM_TARGETS = [
+    # ფრონტი 1: პირდაპირი გაყიდვები & B2B აუდიტი (Framer + Payhip)
+    {
+        "name": "ZeroCentPlus Security & AI Suite (Framer Hub)",
+        "url": "https://" + "zerocentplus.framer" + ".website/",
+        "focus": "18-module Solana Fountain rescue suite, EVM Sentinel firewall, $29 Smart Contract Pre-Audit Kit, and $35 Python Exchange Risk Guard Bot"
+    },
+    {
+        "name": "Python Exchange Risk Guard Bot ($35) & TradingView Indicator ($25)",
+        "url": "https://" + "zerocentplus.framer" + ".website/",
+        "focus": "automated position risk guard, liquidation protection, and volatility indicators for Binance, Bybit, and OKX traders"
+    },
+    # ფრონტი 2: უფასო ინსტრუმენტები, ტრაფიკი, კოსმოსი და რეფერალები (Vercel Hub)
+    {
+        "name": "Solana Fountain — Non-Custodial Rent Reclaimer",
+        "url": "https://" + ".".join(["solana-reclaimer", "vercel", "app"]) + "/",
+        "focus": "batch-closing empty SPL/Token-2022 accounts to reclaim locked SOL rent and scan wallet safety"
+    },
+    {
+        "name": "ZeroCentPlus Global Daily Utilities Hub",
+        "url": "https://" + ".".join(["zerocentplus-global-hub", "vercel", "app"]) + "/",
+        "focus": "free instant loan calculator, strong password generator, QR code creator, and AI prompt builder"
+    },
+    {
+        "name": "Smart Deal & Arcade Hub",
+        "url": "https://" + ".".join(["smart-deal-arcade-hub", "vercel", "app"]) + "/",
+        "focus": "verified crypto exchange fee rebates (Binance, Bybit, OKX) and interactive browser reflex arcade"
+    },
+    {
+        "name": "ZeroCentPlus Horizon — Quantum & Space Lab",
+        "url": "https://" + ".".join(["zerocentplus-horizon", "vercel", "app"]) + "/",
+        "focus": "post-quantum cryptography simulation, deep-space telemetry, and Web3 security sandbox"
+    }
+]
 
 ECOSYSTEM_TARGETS = [
     {
