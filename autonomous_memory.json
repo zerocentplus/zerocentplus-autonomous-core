@@ -1,5 +1,5 @@
 {
-  "cycles": 2,
+  "cycles": 3,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -42,7 +42,12 @@
     "https://ethereum.stackexchange.com/questions/351/is-ethereum-secure-against-an-attack-by-quantum-computers",
     "https://go.dev/blog/go-256ecc-pqc",
     "https://www.uovsig.org/",
-    "https://blog.magnolia-ca.eu/hello/"
+    "https://blog.magnolia-ca.eu/hello/",
+    "https://github.com/aeyakovenko/lean-svm/issues/127",
+    "https://github.com/TechnitiumSoftware/DnsServer/issues/2362",
+    "https://github.com/rajshevde-01/Linkedin-Daily-Post/issues/513",
+    "https://github.com/mt-learns/mengty-learns/issues/12",
+    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
