@@ -1,5 +1,5 @@
 {
-  "cycles": 3,
+  "cycles": 4,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -47,7 +47,10 @@
     "https://github.com/TechnitiumSoftware/DnsServer/issues/2362",
     "https://github.com/rajshevde-01/Linkedin-Daily-Post/issues/513",
     "https://github.com/mt-learns/mengty-learns/issues/12",
-    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+    "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "https://github.com/SecOpsNews/news/issues/81029",
+    "https://github.com/SecOpsNews/news/issues/81001",
+    "https://github.com/ErikFortune/fgv/issues/814"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
