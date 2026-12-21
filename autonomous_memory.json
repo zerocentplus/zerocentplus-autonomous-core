@@ -1,5 +1,5 @@
 {
-  "cycles": 1,
+  "cycles": 2,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -25,7 +25,24 @@
     "https://github.com/0xRayAI/xray/issues/1082",
     "https://dev.to/bkcnetwork/email-code-in-keys-stay-put-how-bkc-nex-handles-sign-in-and-the-evm-compatible-chain-behind-it-ia8",
     "https://dev.to/bkcnetwork/no-password-no-extension-a-developers-walkthrough-of-the-bkc-nex-email-wallet-plus-the-evm-2kd6",
-    "https://dev.to/fonecc/solidity-architecture-essentials-interfaces-access-modifiers-and-indexed-event-design-5gmn"
+    "https://dev.to/fonecc/solidity-architecture-essentials-interfaces-access-modifiers-and-indexed-event-design-5gmn",
+    "https://github.com/SrMessiSOL/rootbit/issues/17",
+    "https://dev.to/walima15/pricing-in-kwacha-settling-in-usdc-what-i-learned-building-kwacha-check-with-coingecko-and-solana-30a6",
+    "https://dev.to/andans/building-long-tail-lens-why-i-score-solana-pools-instead-of-just-ranking-them-1fm6",
+    "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+    "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "https://dev.to/_e4aae51541f4c5468758fb/recording-cloud-processed-webcam-video-with-synchronized-audio-in-the-browser-3f9m",
+    "https://dev.to/301st/how-to-add-hundreds-of-domains-to-search-console-when-dns-is-on-cloudflare-d5h",
+    "https://github.com/chrislittle/azure-vm-lifecycle-planner/issues/48",
+    "https://github.com/sosofism/ms-digest/issues/5",
+    "https://github.com/emme-mouad/veille/issues/3",
+    "https://stackoverflow.com/questions/79638287/query-regarding-ml-kem-support-with-bouncy-castle-1-80-in-maven-spring-boot-appl",
+    "https://stackoverflow.com/questions/79160958/log-08p01-could-not-accept-ssl-connection-eof-detected",
+    "https://ethereum.stackexchange.com/questions/164478/what-post-quantum-secure-hash-functions-are-available-for-usage-in-solidity-smar",
+    "https://ethereum.stackexchange.com/questions/351/is-ethereum-secure-against-an-attack-by-quantum-computers",
+    "https://go.dev/blog/go-256ecc-pqc",
+    "https://www.uovsig.org/",
+    "https://blog.magnolia-ca.eu/hello/"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
