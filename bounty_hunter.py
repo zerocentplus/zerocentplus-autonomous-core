@@ -12,7 +12,7 @@ GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GH_TOKEN = os.environ.get("GH_PAT", "").strip()
 
 # ჩასვით თქვენი Phantom/Solana საფულის მისამართი, სადაც ჯილდოები და საქველმოქმედო თანხები ჩაირიცხება
-PAYOUT_WALLET = "YOUR_SOLANA_OR_USDC_WALLET_ADDRESS"
+PAYOUT_WALLET = "4CEevVsBQEaBPtAkGYKYjAS2dGjML5RtT7ejK21oJyAm"
 STATE_FILE = "bounty_state.json"
 
 BOUNTY_QUERIES = [
