@@ -54,10 +54,13 @@ def find_global_bounties(processed_urls):
     found = []
     queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
     for q in queries:
+              api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
         r = requests.get(
-            f"https://github.com{requests.utils.quote(q)}&sort=created&order=desc&per_page=10",
+            api_url,
+            params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
             headers=headers, timeout=15
         )
+
         if r.status_code != 200:
             continue
         for item in r.json().get("items", []):
