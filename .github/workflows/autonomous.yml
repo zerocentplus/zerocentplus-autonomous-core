@@ -26,6 +26,7 @@ jobs:
           python core_engine.py
           python bounty_hunter.py
           python indexnow_pinger.py
+          python demand_factory.py
       - name: Commit Self-Learned Memory & Logs
         run: |
           git config --local user.email "action@github.com"
