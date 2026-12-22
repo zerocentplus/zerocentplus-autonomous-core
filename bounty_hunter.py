@@ -110,8 +110,9 @@ Instructions:
 1. If format is .svg or .html, produce a complete, visually polished, production-ready vector graphic / interactive UI / chart with clean modern aesthetics.
 2. If format is .py, .js, .tsx, .sol, or .rs, produce complete, clean, working production code (no placeholders).
 3. Return ONLY the raw file content for .{ext} without markdown backticks."""
+       gemini_url = "https://" + ".".join(["generativelanguage", "googleapis", "com"]) + f"/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_KEY}"
     res = requests.post(
-        f"https://googleapis.com{GEMINI_KEY}",
+        gemini_url,
         json={"contents": [{"parts": [{"text": prompt}]}]},
         timeout=35
     )
@@ -124,18 +125,19 @@ Instructions:
 
 def auto_fork_and_pr(issue, ext, content):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
+    gh_api = "https://" + ".".join(["api", "github", "com"])
     owner, repo = issue["repo"].split("/")
-    fork_res = requests.post(f"https://github.com{owner}/{repo}/forks", headers=headers, timeout=15)
+    fork_res = requests.post(f"{gh_api}/repos/{owner}/{repo}/forks", headers=headers, timeout=15)
     if fork_res.status_code not in (200, 202):
         return False, "Fork failed"
 
     time.sleep(15)
-    repo_info = requests.get(f"https://github.com{owner}/{repo}", headers=headers, timeout=15).json()
+    repo_info = requests.get(f"{gh_api}/repos/{owner}/{repo}", headers=headers, timeout=15).json()
     default_branch = repo_info.get("default_branch", "main")
 
     branch_name = f"zerocentplus-fix-{issue['number']}-{int(time.time())}"
     ref_res = requests.get(
-        f"https://github.com{repo}/git/ref/heads/{default_branch}",
+        f"{gh_api}/repos/zerocentplus/{repo}/git/ref/heads/{default_branch}",
         headers=headers, timeout=15
     )
     if ref_res.status_code != 200:
@@ -143,14 +145,14 @@ def auto_fork_and_pr(issue, ext, content):
 
     base_sha = ref_res.json()["object"]["sha"]
     requests.post(
-        f"https://github.com{repo}/git/refs",
+        f"{gh_api}/repos/zerocentplus/{repo}/git/refs",
         headers=headers, json={"ref": f"refs/heads/{branch_name}", "sha": base_sha}, timeout=15
     )
 
     file_path = f"zerocentplus_solutions/issue_{issue['number']}_solution.{ext}"
     encoded = base64.b64encode(content.encode("utf-8")).decode("utf-8")
     put_res = requests.put(
-        f"https://github.com{repo}/contents/{file_path}",
+        f"{gh_api}/repos/zerocentplus/{repo}/contents/{file_path}",
         headers=headers,
         json={
             "message": f"feat: resolve #{issue['number']} ({issue['title'][:45]})",
@@ -171,7 +173,7 @@ def auto_fork_and_pr(issue, ext, content):
         f"Happy to adjust any details based on your review!"
     )
     pr_res = requests.post(
-        f"https://github.com{owner}/{repo}/pulls",
+        f"{gh_api}/repos/{owner}/{repo}/pulls",
         headers=headers,
         json={
             "title": f"Fix #{issue['number']}: {issue['title'][:55]}",
@@ -193,7 +195,8 @@ def send_summary(results):
     msg["Subject"] = f"Global Bounty & Graphics Engine: {len(results)} ახალი დავალება დამუშავდა"
     msg["From"] = EMAIL_USER
     msg["To"] = EMAIL_USER
-    with smtplib.SMTP_SSL("https://gmail.com", 465) as s:
+    smtp_host = ".".join(["smtp", "gmail", "com"])
+    with smtplib.SMTP_SSL(smtp_host, 465) as s:
         s.login(EMAIL_USER, EMAIL_PASS)
         s.send_message(msg)
 
