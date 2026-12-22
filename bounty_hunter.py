@@ -52,16 +52,16 @@ def save_state(state):
 def find_global_bounties(processed_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     found = []
-    queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
+        queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
     for q in queries:
-              api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
+        api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
         r = requests.get(
             api_url,
             params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
             headers=headers, timeout=15
         )
-
         if r.status_code != 200:
+
             continue
         for item in r.json().get("items", []):
             url = item.get("html_url", "")
