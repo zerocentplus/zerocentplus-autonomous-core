@@ -16,6 +16,7 @@ STATE_FILE = "demand_factory_state.json"
 CATALOG_FILE = "generated_tools/catalog.json"
 PORTFOLIO_URL = "https://" + "zerocentplus.framer" + ".website/"
 HUB_URL = "https://" + ".".join(["zerocentplus-global-hub", "vercel", "app"]) + "/"
+GH_API = "https://" + ".".join(["api", "github", "com"])
 
 DEMAND_QUERIES = [
     '"need a script" OR "looking for a tool" python is:issue is:open',
@@ -40,9 +41,8 @@ def save_json(path, data):
 def find_user_demand(seen_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     q = random.choice(DEMAND_QUERIES)
-    api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
     r = requests.get(
-        api_url,
+        f"{GH_API}/search/issues",
         params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
         headers=headers, timeout=15
     )
@@ -84,7 +84,7 @@ Return ONLY valid HTML starting with <!DOCTYPE html> and nothing else."""
         text = text.replace("```html", "").replace("```", "").strip()
         if "<!DOCTYPE html>" in text or "<html" in text:
             return text
-
+    return None
 
 def post_offer_comment(demand, tool_github_url):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
@@ -94,9 +94,8 @@ def post_offer_comment(demand, tool_github_url):
         f"- **Full Security & AI Utility Suite:** {PORTFOLIO_URL}\n\n"
         f"Feel free to use it! If it saves you time, a quick star/share of **{HUB_URL}** helps us keep building free tools—or reach out via our hub if you need a custom paid build or API integration."
     )
-    comment_url = "https://" + ".".join(["api", "github", "com"]) + f"/repos/{demand['repo']}/issues/{demand['number']}/comments"
     r = requests.post(
-        comment_url,
+        f"{GH_API}/repos/{demand['repo']}/issues/{demand['number']}/comments",
         headers=headers, json={"body": comment}, timeout=15
     )
     return r.status_code in (200, 201)
@@ -121,7 +120,6 @@ def send_report_email(demand, filename, tool_github_url, commented):
         s.login(EMAIL_USER, EMAIL_PASS)
         s.send_message(msg)
 
-
 def run():
     state = load_json(STATE_FILE, {"seen": []})
     catalog = load_json(CATALOG_FILE, [])
@@ -141,7 +139,7 @@ def run():
     with open(filepath, "w", encoding="utf-8") as f:
         f.write(html_code)
 
-    tool_github_url = f"https://github.com{filepath}"
+    tool_github_url = "https://" + ".".join(["github", "com"]) + f"/zerocentplus/zerocentplus-autonomous-core/blob/main/{filepath}"
     catalog.insert(0, {
         "title": demand["title"][:80],
         "file": filepath,
