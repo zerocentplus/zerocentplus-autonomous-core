@@ -15,12 +15,14 @@ GH_TOKEN = os.environ.get("GH_PAT", "").strip()
 # ჩასვით თქვენი Phantom/Solana საფულის მისამართი:
 PAYOUT_WALLET = "4CEevVsBQEaBPtAkGYKYjAS2dGjML5RtT7ejK21oJyAm"
 STATE_FILE = "bounty_state.json"
-
 BOUNTY_QUERIES = [
     'label:bounty is:issue is:open',
     '"💎" "Bounty" is:issue is:open',
     'label:reward is:issue is:open',
-    'solana bounty is:issue is:open'
+    'solana bounty is:issue is:open',
+    'org:code-423n4 is:issue is:open',
+    'org:sherlock-audit is:issue is:open',
+    '"audit" "prize pool" solidity OR rust is:issue is:open'
 ]
 
 def load_state():
