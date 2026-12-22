@@ -22,6 +22,12 @@ ECOSYSTEM_TARGETS = [
         "url": "https://" + "zerocentplus.framer" + ".website/",
         "focus": "18-module Solana Fountain rescue suite, EVM Sentinel firewall, $29 Smart Contract Pre-Audit Kit, and $35 Python Exchange Risk Guard Bot"
     },
+        {
+        "name": "AevumGuard Pre-Sign Security Firewall API ($19-$49/mo)",
+        "url": "https://" + ".".join(["rapidapi", "com"]) + "/zerocentplus/api/aevumguard-pre-sign-security-firewall",
+        "focus": "REST API for AI agents and Web3 wallets to screen destination addresses and transaction risk before signing"
+    },
+
     {
         "name": "Python Exchange Risk Guard Bot ($35) & TradingView Indicator ($25)",
         "url": "https://" + "zerocentplus.framer" + ".website/",
