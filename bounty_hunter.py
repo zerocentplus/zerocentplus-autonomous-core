@@ -93,7 +93,7 @@ def auto_fork_and_open_pr(issue_url, title, solution_markdown):
         fork_data = fork_res.json()
         my_login = fork_data.get("owner", {}).get("login", "zerocentplus")
         default_branch = fork_data.get("default_branch", "main")
-        time.sleep(6)
+        time.sleep(15)
 
         # 2. Get base branch SHA
         ref_res = requests.get(f"{api_base}/repos/{my_login}/{repo}/git/ref/heads/{default_branch}", headers=gh_headers(), timeout=15)
