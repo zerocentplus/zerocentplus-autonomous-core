@@ -230,9 +230,9 @@ def send_report(subject, body):
     msg["Subject"] = subject
     msg["From"] = EMAIL_USER
     msg["To"] = EMAIL_USER
-    try:    smtp_host = ".".join(["smtp", "gmail", "com"])
-    with smtplib.SMTP_SSL(smtp_host, 465) as s:
-
+      try:
+        smtp_host = ".".join(["smtp", "gmail", "com"])
+        with smtplib.SMTP_SSL(smtp_host, 465) as s:
             s.login(EMAIL_USER, EMAIL_PASS)
             s.send_message(msg)
     except Exception as e:
