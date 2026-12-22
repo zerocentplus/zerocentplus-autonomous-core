@@ -40,19 +40,25 @@ def save_json(path, data):
 def find_user_demand(seen_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     q = random.choice(DEMAND_QUERIES)
+    api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
     r = requests.get(
-        f"https://github.com{requests.utils.quote(q)}&sort=created&order=desc&per_page=10",
+        api_url,
+        params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
         headers=headers, timeout=15
     )
     if r.status_code != 200:
         return None
     for item in r.json().get("items", []):
         url = item.get("html_url", "")
-        repo_full = url.split("github.com/")[1].split("/issues/")[0] if "github.com/" in url else ""
+        title = item.get("title", "")
+        body = item.get("body") or ""
+        repo_full = url.split("https://github.com")[1].split("/issues/")[0] if "https://github.com" in url else ""
+        if any(b in f"{title} {body} {repo_full}".lower() for b in ["russia", "russian", "georgia", "tbilisi", ".ru/", ".ge/"]):
+            continue
         if url not in seen_urls and not repo_full.startswith("zerocentplus/"):
             return {
-                "title": item.get("title", ""),
-                "body": (item.get("body") or "")[:900],
+                "title": title,
+                "body": body[:900],
                 "url": url,
                 "repo": repo_full,
                 "number": item.get("number")
@@ -67,8 +73,9 @@ Details: {demand['body']}
 
 Generate a complete, clean, standalone single-file HTML/JS browser utility (with embedded dark UI styling) that directly solves their need so it can also be hosted on our website.
 Return ONLY valid HTML starting with <!DOCTYPE html> and nothing else."""
+    gemini_url = "https://" + ".".join(["generativelanguage", "googleapis", "com"]) + f"/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_KEY}"
     res = requests.post(
-        f"https://googleapis.com{GEMINI_KEY}",
+        gemini_url,
         json={"contents": [{"parts": [{"text": prompt}]}]},
         timeout=30
     )
@@ -77,7 +84,7 @@ Return ONLY valid HTML starting with <!DOCTYPE html> and nothing else."""
         text = text.replace("```html", "").replace("```", "").strip()
         if "<!DOCTYPE html>" in text or "<html" in text:
             return text
-    return None
+
 
 def post_offer_comment(demand, tool_github_url):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
