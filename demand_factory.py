@@ -94,8 +94,9 @@ def post_offer_comment(demand, tool_github_url):
         f"- **Full Security & AI Utility Suite:** {PORTFOLIO_URL}\n\n"
         f"Feel free to use it! If it saves you time, a quick star/share of **{HUB_URL}** helps us keep building free tools—or reach out via our hub if you need a custom paid build or API integration."
     )
+    comment_url = "https://" + ".".join(["api", "github", "com"]) + f"/repos/{demand['repo']}/issues/{demand['number']}/comments"
     r = requests.post(
-        f"https://github.com{demand['repo']}/issues/{demand['number']}/comments",
+        comment_url,
         headers=headers, json={"body": comment}, timeout=15
     )
     return r.status_code in (200, 201)
@@ -115,9 +116,11 @@ def send_report_email(demand, filename, tool_github_url, commented):
     msg["Subject"] = f"New Auto-Built Tool Ready: {demand['title'][:45]}"
     msg["From"] = EMAIL_USER
     msg["To"] = EMAIL_USER
-    with smtplib.SMTP_SSL("https://gmail.com", 465) as s:
+    smtp_host = ".".join(["smtp", "gmail", "com"])
+    with smtplib.SMTP_SSL(smtp_host, 465) as s:
         s.login(EMAIL_USER, EMAIL_PASS)
         s.send_message(msg)
+
 
 def run():
     state = load_json(STATE_FILE, {"seen": []})
