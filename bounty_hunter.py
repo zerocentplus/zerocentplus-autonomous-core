@@ -1,4 +1,4 @@
-import os
+﻿import os
 import re
 import json
 import time
@@ -20,9 +20,9 @@ STATE_FILE = "bounty_state.json"
 BOUNTY_QUERIES = [
     'label:bounty is:issue is:open',
     'label:reward is:issue is:open',
-    '"悬赏" OR "奖金" OR "赏金" is:issue is:open',
-    '"報酬" OR "バウンティ" is:issue is:open',
-    '"현상금" OR "바운티" is:issue is:open',
+    '"æ‚¬èµ" OR "å¥–é‡‘" OR "èµé‡‘" is:issue is:open',
+    '"å ±é…¬" OR "ãƒã‚¦ãƒ³ãƒ†ã‚£" is:issue is:open',
+    '"í˜„ìƒê¸ˆ" OR "ë°”ìš´í‹°" is:issue is:open',
     '"recompensa" OR "bounty" svg OR canvas OR chart OR ui is:issue is:open',
     'org:code-423n4 is:issue is:open',
     'org:sherlock-audit is:issue is:open',
@@ -52,7 +52,7 @@ def save_state(state):
 def find_global_bounties(processed_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     found = []
-        queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
+    queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
     for q in queries:
         api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
         r = requests.get(
@@ -193,9 +193,9 @@ def auto_fork_and_pr(issue, ext, content):
 def send_summary(results):
     if not EMAIL_PASS or not results:
         return
-    body = "ZeroCentPlus გლობალური ავტონომიური ბოტის ანგარიში (აზია / ევროპა / ამერიკა):\n\n" + "\n".join(results)
+    body = "ZeroCentPlus áƒ’áƒšáƒáƒ‘áƒáƒšáƒ£áƒ áƒ˜ áƒáƒ•áƒ¢áƒáƒœáƒáƒ›áƒ˜áƒ£áƒ áƒ˜ áƒ‘áƒáƒ¢áƒ˜áƒ¡ áƒáƒœáƒ’áƒáƒ áƒ˜áƒ¨áƒ˜ (áƒáƒ–áƒ˜áƒ / áƒ”áƒ•áƒ áƒáƒžáƒ / áƒáƒ›áƒ”áƒ áƒ˜áƒ™áƒ):\n\n" + "\n".join(results)
     msg = MIMEText(body, "plain", "utf-8")
-    msg["Subject"] = f"Global Bounty & Graphics Engine: {len(results)} ახალი დავალება დამუშავდა"
+    msg["Subject"] = f"Global Bounty & Graphics Engine: {len(results)} áƒáƒ®áƒáƒšáƒ˜ áƒ“áƒáƒ•áƒáƒšáƒ”áƒ‘áƒ áƒ“áƒáƒ›áƒ£áƒ¨áƒáƒ•áƒ“áƒ"
     msg["From"] = EMAIL_USER
     msg["To"] = EMAIL_USER
     smtp_host = ".".join(["smtp", "gmail", "com"])
@@ -213,7 +213,7 @@ def run():
             continue
         ok, info = auto_fork_and_pr(issue, ext, content)
         state["processed"].append(issue["url"])
-        report.append(f"- [{issue['repo']} #{issue['number']}] ({ext}) -> {'PR გაიხსნა: ' + info if ok else info}")
+        report.append(f"- [{issue['repo']} #{issue['number']}] ({ext}) -> {'PR áƒ’áƒáƒ˜áƒ®áƒ¡áƒœáƒ: ' + info if ok else info}")
         time.sleep(5)
     save_state(state)
     send_summary(report)
