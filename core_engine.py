@@ -50,8 +50,7 @@ ECOSYSTEM_TARGETS = [
         "focus": "verified crypto exchange fee rebates (Binance, Bybit, OKX) and interactive browser reflex arcade"
     },
 ]
-
-   def find_global_bounties(processed_urls):
+def find_global_bounties(processed_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     found = []
     queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
@@ -297,4 +296,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
