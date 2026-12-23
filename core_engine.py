@@ -49,19 +49,19 @@ ECOSYSTEM_TARGETS = [
         "url": "https://" + ".".join(["smart-deal-arcade-hub", "vercel", "app"]) + "/",
         "focus": "verified crypto exchange fee rebates (Binance, Bybit, OKX) and interactive browser reflex arcade"
     },
-    {
-        "name": "ZeroCentPlus Horizon — Quantum & Space Lab",
-        "url": "https://" + ".".join(["zerocentplus-horizon", "vercel", "app"]) + "/",
-        "focus": "post-quantum cryptography simulation, deep-space telemetry, and Web3 security sandbox"
-    }
-]
+   def find_global_bounties(processed_urls):
+    headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
+    found = []
+    queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
+    for q in queries:
+        api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
+        r = requests.get(
+            api_url,
+            params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
+            headers=headers, timeout=15
+        )
+        if r.status_code != 200:
 
-ECOSYSTEM_TARGETS = [
-    {
-        "name": "Smart Deal & Arcade Hub",
-        "url": "https://smart-deal-arcade-hub." + "vercel.app/",
-        "focus": "15-second crypto market reflex mini-game, live AI/tech deals, and tier-1 exchange rebates (Binance 1035190793, Bybit 167656, OKX HGME4SXC)"
-    },
     {
         "name": "ZeroCentPlus Horizon",
         "url": "https://zerocentplus-horizon." + "vercel.app/",
