@@ -59,6 +59,7 @@ ECOSYSTEM_TARGETS = [
         "url": "https://solana-reclaimer." + "vercel.app/",
         "focus": "Non-custodial Solana rent reclaimer, empty SPL token account closer, and wallet security scanner"
     }
+]
 
 GLOBAL_60_PLATFORMS = [
     "GitHub", "GitLab", "Codeberg", "SourceForge", "CodePen", "JSFiddle", "Replit", "StackBlitz",
@@ -281,6 +282,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 
