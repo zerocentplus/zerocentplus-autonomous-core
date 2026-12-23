@@ -113,7 +113,7 @@ Instructions:
 1. If format is .svg or .html, produce a complete, visually polished, production-ready vector graphic / interactive UI / chart with clean modern aesthetics.
 2. If format is .py, .js, .tsx, .sol, or .rs, produce complete, clean, working production code (no placeholders).
 3. Return ONLY the raw file content for .{ext} without markdown backticks."""
-       gemini_url = "https://" + ".".join(["generativelanguage", "googleapis", "com"]) + f"/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_KEY}"
+    gemini_url = "https://" + ".".join(["generativelanguage", "googleapis", "com"]) + f"/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_KEY}"
     res = requests.post(
         gemini_url,
         json={"contents": [{"parts": [{"text": prompt}]}]},
@@ -221,3 +221,4 @@ def run():
 
 if __name__ == "__main__":
     run()
+
