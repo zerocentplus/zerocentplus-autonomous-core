@@ -205,14 +205,14 @@ def send_summary(results):
 
 def run():
     state = load_state()
-    issues = find_global_bounties(state["processed"])
+    issues = find_global_bounties(state.setdefault("processed", []))
     report = []
     for issue in issues:
         ext, content = generate_solution(issue)
         if not content:
             continue
         ok, info = auto_fork_and_pr(issue, ext, content)
-        state["processed"].append(issue["url"])
+        state.setdefault("processed", []).append(issue["url"])
         report.append(f"- [{issue['repo']} #{issue['number']}] ({ext}) -> {'PR áƒ’áƒáƒ˜áƒ®áƒ¡áƒœáƒ: ' + info if ok else info}")
         time.sleep(5)
     save_state(state)
@@ -221,4 +221,5 @@ def run():
 
 if __name__ == "__main__":
     run()
+
 
