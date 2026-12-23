@@ -219,7 +219,8 @@ def send_report(subject, body):
     msg["To"] = EMAIL_USER
     try:
         smtp_host = ".".join(["smtp", "gmail", "com"])
-        with smtplib.SMTP_SSL(smtp_host, 465) as s:
+        with smtplib.SMTP(smtp_host, 587) as s:
+            s.starttls()
             s.login(EMAIL_USER, EMAIL_PASS)
             s.send_message(msg)
     except Exception as e:
@@ -282,6 +283,7 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
 

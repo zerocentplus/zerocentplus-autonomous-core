@@ -19,14 +19,11 @@ STATE_FILE = "bounty_state.json"
 
 BOUNTY_QUERIES = [
     'label:bounty is:issue is:open',
-    'label:reward is:issue is:open',
-    '"æ‚¬èµ" OR "å¥–é‡‘" OR "èµé‡‘" is:issue is:open',
-    '"å ±é…¬" OR "ãƒã‚¦ãƒ³ãƒ†ã‚£" is:issue is:open',
-    '"í˜„ìƒê¸ˆ" OR "ë°”ìš´í‹°" is:issue is:open',
-    '"recompensa" OR "bounty" svg OR canvas OR chart OR ui is:issue is:open',
-    'org:code-423n4 is:issue is:open',
-    'org:sherlock-audit is:issue is:open',
-    'solana OR rust OR web3 bounty is:issue is:open'
+    'label:"💎 Bounty" is:issue is:open',
+    '"bounty" (USDC OR USDT OR SOL OR ETH) is:issue is:open',
+    '"algora" OR "opire" OR "issuehunt" is:issue is:open',
+    '"paid" (python OR typescript OR react OR svg OR logo) is:issue is:open',
+    '"reward" (script OR bot OR api OR dashboard) is:issue is:open'
 ]
 
 def is_excluded_region(text):
@@ -221,5 +218,6 @@ def run():
 
 if __name__ == "__main__":
     run()
+
 
 
