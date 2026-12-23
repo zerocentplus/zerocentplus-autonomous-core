@@ -49,21 +49,7 @@ ECOSYSTEM_TARGETS = [
         "url": "https://" + ".".join(["smart-deal-arcade-hub", "vercel", "app"]) + "/",
         "focus": "verified crypto exchange fee rebates (Binance, Bybit, OKX) and interactive browser reflex arcade"
     },
-]
-def find_global_bounties(processed_urls):
-    headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
-    found = []
-    queries = random.sample(BOUNTY_QUERIES, k=min(4, len(BOUNTY_QUERIES)))
-    for q in queries:
-        api_url = "https://" + ".".join(["api", "github", "com"]) + "/search/issues"
-        r = requests.get(
-            api_url,
-            params={"q": q, "sort": "created", "order": "desc", "per_page": 10},
-            headers=headers, timeout=15
-        )
-        if r.status_code != 200:
-
-    {
+{
         "name": "ZeroCentPlus Horizon",
         "url": "https://zerocentplus-horizon." + "vercel.app/",
         "focus": "Post-quantum ZK-proof interactive lab, real-time EVM gas telemetry, and embeddable developer widgets"
@@ -295,5 +281,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
 
