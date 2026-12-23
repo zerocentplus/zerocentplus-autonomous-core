@@ -1,5 +1,5 @@
 {
-  "cycles": 6,
+  "cycles": 7,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -61,7 +61,16 @@
     "https://github.com/alineuh/newsletter/issues/124",
     "https://github.com/alexcastrodev/my-university/issues/419",
     "https://github.com/permitzip/mutinybim/issues/2271",
-    "https://news.ycombinator.com/item?id=51008667"
+    "https://news.ycombinator.com/item?id=51008667",
+    "https://dev.to/wkalidev/my-agent-never-crashed-sentry-traces-showed-three-bugs-it-was-hiding-385j",
+    "https://dev.to/abdeldjalilchougui/token-nft-mint-brnmj-anchor-ynshy-spl-token-w-nft-frydan-m-metaplex-metadata-20eo",
+    "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+    "https://dev.to/pavelbelov/a-seek-and-a-late-timer-tick-look-the-same-pausing-a-video-at-the-end-of-each-subtitle-99k",
+    "https://dev.to/parsajiravand/your-resize-listener-lies-on-mobile-visualviewport-doesnt-4mam",
+    "https://dev.to/bkcnetwork/sign-up-for-bkc-nex-in-four-steps-an-email-code-in-front-a-post-quantum-evm-chain-behind-it-5fo1",
+    "https://github.com/prestonbrown/helixscreen/issues/2434",
+    "https://github.com/bug-ops/exarch/issues/1526",
+    "https://github.com/bug-ops/exarch/issues/1520"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
