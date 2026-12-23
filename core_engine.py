@@ -1,4 +1,4 @@
-import os
+﻿import os
 import json
 import time
 import random
@@ -16,7 +16,7 @@ GH_TOKEN = os.environ.get("GH_PAT", "").strip()
 MEMORY_FILE = "autonomous_memory.json"
 FEEDBACK_FILE = "feedback.md"
 ECOSYSTEM_TARGETS = [
-    # ფრონტი 1: პირდაპირი გაყიდვები & B2B აუდიტი (Framer + Payhip)
+    # áƒ¤áƒ áƒáƒœáƒ¢áƒ˜ 1: áƒžáƒ˜áƒ áƒ“áƒáƒžáƒ˜áƒ áƒ˜ áƒ’áƒáƒ§áƒ˜áƒ“áƒ•áƒ”áƒ‘áƒ˜ & B2B áƒáƒ£áƒ“áƒ˜áƒ¢áƒ˜ (Framer + Payhip)
     {
         "name": "ZeroCentPlus Security & AI Suite (Framer Hub)",
         "url": "https://" + "zerocentplus.framer" + ".website/",
@@ -33,9 +33,9 @@ ECOSYSTEM_TARGETS = [
         "url": "https://" + "zerocentplus.framer" + ".website/",
         "focus": "automated position risk guard, liquidation protection, and volatility indicators for Binance, Bybit, and OKX traders"
     },
-    # ფრონტი 2: უფასო ინსტრუმენტები, ტრაფიკი, კოსმოსი და რეფერალები (Vercel Hub)
+    # áƒ¤áƒ áƒáƒœáƒ¢áƒ˜ 2: áƒ£áƒ¤áƒáƒ¡áƒ áƒ˜áƒœáƒ¡áƒ¢áƒ áƒ£áƒ›áƒ”áƒœáƒ¢áƒ”áƒ‘áƒ˜, áƒ¢áƒ áƒáƒ¤áƒ˜áƒ™áƒ˜, áƒ™áƒáƒ¡áƒ›áƒáƒ¡áƒ˜ áƒ“áƒ áƒ áƒ”áƒ¤áƒ”áƒ áƒáƒšáƒ”áƒ‘áƒ˜ (Vercel Hub)
     {
-        "name": "Solana Fountain — Non-Custodial Rent Reclaimer",
+        "name": "Solana Fountain â€” Non-Custodial Rent Reclaimer",
         "url": "https://" + ".".join(["solana-reclaimer", "vercel", "app"]) + "/",
         "focus": "batch-closing empty SPL/Token-2022 accounts to reclaim locked SOL rent and scan wallet safety"
     },
@@ -49,6 +49,8 @@ ECOSYSTEM_TARGETS = [
         "url": "https://" + ".".join(["smart-deal-arcade-hub", "vercel", "app"]) + "/",
         "focus": "verified crypto exchange fee rebates (Binance, Bybit, OKX) and interactive browser reflex arcade"
     },
+]
+
    def find_global_bounties(processed_urls):
     headers = {"Authorization": f"token {GH_TOKEN}", "Accept": "application/vnd.github.v3+json"}
     found = []
@@ -280,7 +282,7 @@ def main():
     save_memory(mem)
 
     report = (
-        f"ZeroCentPlus Autonomous Engine — Cycle #{mem['cycles']} ({now})\n"
+        f"ZeroCentPlus Autonomous Engine â€” Cycle #{mem['cycles']} ({now})\n"
         f"Updated Self-Learned Strategy: {mem['strategy_notes']}\n"
         f"Next Cycle Keywords: {', '.join(mem['best_topics'])}\n"
         f"Live Auto-Published: {live_posts} | Total Generated: {len(actions_log)}\n"
@@ -295,3 +297,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
