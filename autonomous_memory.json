@@ -1,5 +1,5 @@
 {
-  "cycles": 8,
+  "cycles": 9,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -71,7 +71,13 @@
     "https://github.com/prestonbrown/helixscreen/issues/2434",
     "https://github.com/bug-ops/exarch/issues/1526",
     "https://github.com/bug-ops/exarch/issues/1520",
-    "https://news.ycombinator.com/item?id=51025581"
+    "https://news.ycombinator.com/item?id=51025581",
+    "https://dev.to/solsaver/42000-sol-is-sitting-in-solana-programs-because-rent-got-cheaper-kad",
+    "https://dev.to/xyzyrai/jupiter-swap-v2-referral-fees-in-dec-2026-why-5-20-bps-fails-on-order-simd-0437-rent-math-and-3p7h",
+    "https://quin.fyi/posts/skymall.html",
+    "https://github.com/probityai/agent-evidence-vectors/issues/1061",
+    "https://github.com/intrusiveai/attack_harness/issues/69",
+    "https://github.com/intrusiveai/operator_sandbox/issues/92"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
