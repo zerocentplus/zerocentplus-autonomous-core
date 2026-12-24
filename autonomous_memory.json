@@ -1,5 +1,5 @@
 {
-  "cycles": 11,
+  "cycles": 12,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -84,7 +84,15 @@
     "https://github.com/rahmanramsi/daily-digest-ai/issues/337",
     "https://github.com/eribertocz/ornis/issues/289",
     "https://github.com/flyingobsidian/gcloud-go/issues/2358",
-    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/20"
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/20",
+    "https://github.com/SalesSquad/junction-pets/issues/80",
+    "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+    "https://gram-editor.com/posts/release-3.8.0/",
+    "https://dev.to/noahlind/why-javascript-timers-drift-in-background-tabs-and-how-to-fix-it-52fm",
+    "https://dev.to/aitrawog/santas-workshop-can-the-grinch-steal-santas-password-from-your-webgpu-1li6",
+    "https://github.com/Tsafaras/aeacus/issues/3",
+    "https://github.com/Tsafaras/aeacus/issues/2",
+    "https://github.com/Tsafaras/aeacus/issues/1"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
