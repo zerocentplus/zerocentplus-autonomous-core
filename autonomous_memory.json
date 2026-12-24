@@ -1,5 +1,5 @@
 {
-  "cycles": 10,
+  "cycles": 11,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -81,7 +81,10 @@
     "https://eieio.games/shellvetica/",
     "https://github.com/intrusiveai/operator_sandbox/issues/95",
     "https://github.com/Voxterrae/HUB_Optimus/issues/2265",
-    "https://github.com/rahmanramsi/daily-digest-ai/issues/337"
+    "https://github.com/rahmanramsi/daily-digest-ai/issues/337",
+    "https://github.com/eribertocz/ornis/issues/289",
+    "https://github.com/flyingobsidian/gcloud-go/issues/2358",
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/20"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
