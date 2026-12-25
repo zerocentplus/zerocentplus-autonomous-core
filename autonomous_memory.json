@@ -1,5 +1,5 @@
 {
-  "cycles": 15,
+  "cycles": 16,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -104,7 +104,12 @@
     "https://github.com/BobIvans/miniature-infrence/issues/36",
     "https://github.com/gergelyvagujhelyi/Sotto/issues/228",
     "https://github.com/Tyaoo/picker/issues/1612",
-    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/25"
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/25",
+    "https://dev.to/solstackxyz/blockhash-not-found-and-block-height-exceeded-why-solana-transactions-expire-in-about-30-1df0",
+    "https://dev.to/kawasakirpc/chapter-25-the-prize-money-arrived-in-stablecoins-3olf",
+    "https://github.com/AtomChen0425/Global_Trends/issues/310",
+    "https://github.com/septiannur/pqc-lab/issues/1",
+    "https://github.com/bug-ops/mcp-execution/issues/809"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
