@@ -1,5 +1,5 @@
 {
-  "cycles": 14,
+  "cycles": 15,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -100,7 +100,11 @@
     "https://www.openwall.com/lists/oss-security/2026/12/24/12",
     "https://github.com/jaredec/todayinai/issues/346",
     "https://github.com/petal-labs/trout/issues/118",
-    "https://github.com/genesis-agents/insight-tree/issues/135"
+    "https://github.com/genesis-agents/insight-tree/issues/135",
+    "https://github.com/BobIvans/miniature-infrence/issues/36",
+    "https://github.com/gergelyvagujhelyi/Sotto/issues/228",
+    "https://github.com/Tyaoo/picker/issues/1612",
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/25"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
