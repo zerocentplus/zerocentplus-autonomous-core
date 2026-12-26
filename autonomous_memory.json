@@ -1,5 +1,5 @@
 {
-  "cycles": 20,
+  "cycles": 21,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -126,7 +126,13 @@
     "https://alexwlchan.net/2026/static-git/",
     "https://github.com/OtonashiHorobu/refrain/issues/517",
     "https://github.com/nefr0/agent-console/issues/571",
-    "https://github.com/Termix-SSH/Plugin-Credential-Tools/issues/24"
+    "https://github.com/Termix-SSH/Plugin-Credential-Tools/issues/24",
+    "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "https://dev.to/nmktsicdvpgl/why-exported-ai-slides-are-hard-to-edit-and-what-a-browser-can-actually-recover-3ef2",
+    "https://dev.to/koumen/compress-a-pdf-to-fit-an-upload-limit-without-uploading-it-30b7",
+    "https://github.com/tangem/tangem-app-android/issues/94",
+    "https://github.com/iterion-cloud/iterion/issues/4721",
+    "https://github.com/logos-co/rfp/issues/326"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
