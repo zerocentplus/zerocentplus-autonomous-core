@@ -1,5 +1,5 @@
 {
-  "cycles": 22,
+  "cycles": 23,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -135,7 +135,11 @@
     "https://github.com/logos-co/rfp/issues/326",
     "https://github.com/6529-Collections/6529-translate/issues/1002",
     "https://github.com/openchack/cred-share/issues/10",
-    "https://github.com/confighubai/confighub-mini-plugin/issues/569"
+    "https://github.com/confighubai/confighub-mini-plugin/issues/569",
+    "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "https://github.com/CloudSecurityAlliance/Post-Quantum-Cryptography-Guidance/issues/200",
+    "https://github.com/CloudSecurityAlliance/SecID/issues/644",
+    "https://github.com/HuggerHustle/ai-radar/issues/590"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
