@@ -1,5 +1,5 @@
 {
-  "cycles": 23,
+  "cycles": 24,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -139,7 +139,10 @@
     "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
     "https://github.com/CloudSecurityAlliance/Post-Quantum-Cryptography-Guidance/issues/200",
     "https://github.com/CloudSecurityAlliance/SecID/issues/644",
-    "https://github.com/HuggerHustle/ai-radar/issues/590"
+    "https://github.com/HuggerHustle/ai-radar/issues/590",
+    "https://github.com/TelegramMessenger/telegram-login-android/issues/23",
+    "https://github.com/kamisaberi/xtorch-examples/issues/442",
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/31"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
