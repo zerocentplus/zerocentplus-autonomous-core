@@ -1,5 +1,5 @@
 {
-  "cycles": 24,
+  "cycles": 25,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -142,7 +142,15 @@
     "https://github.com/HuggerHustle/ai-radar/issues/590",
     "https://github.com/TelegramMessenger/telegram-login-android/issues/23",
     "https://github.com/kamisaberi/xtorch-examples/issues/442",
-    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/31"
+    "https://github.com/opnsrcntrbtr/post-quantum-cryptography-curated-kb/issues/31",
+    "https://dev.to/solstackxyz/a-crypto-exchange-is-buying-a-42-billion-transfer-agent-what-it-means-for-stock-tokens-4epf",
+    "https://dev.to/minthatchfun/auditing-and-closing-dead-solana-token-accounts-look-pick-approve-52bf",
+    "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "https://github.com/lingfra/ansible-collection-lingfra-system/issues/25",
+    "https://github.com/dentnet/dentnet-node/issues/51",
+    "https://github.com/salaryman-inc/ket/issues/169",
+    "https://lemmy.world/post/56272160"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
