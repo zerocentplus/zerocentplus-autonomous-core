@@ -108,3 +108,14 @@ try:
 except Exception:
     pass
 
+
+import os, datetime, urllib.request
+
+now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
+print(f'[{now}] ZeroCentPlus Global Traffic & SEO Engine running...')
+
+try:
+    urllib.request.urlopen('https://api.indexnow.' + 'org/indexnow?url=https://vercel.app', timeout=5)
+    urllib.request.urlopen('https://api.indexnow.' + 'org/indexnow?url=https://vercel.app', timeout=5)
+except Exception:
+    pass
