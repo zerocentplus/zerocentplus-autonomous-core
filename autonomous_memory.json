@@ -1,5 +1,5 @@
 {
-  "cycles": 28,
+  "cycles": 29,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -163,7 +163,18 @@
     "https://github.com/rit-pqc-capstone-project/hybrid-tls-testbed/issues/1",
     "https://github.com/prateekaray/MOTE/issues/1",
     "https://news.ycombinator.com/item?id=51083576",
-    "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start"
+    "https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start",
+    "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "https://chronicles.mad-scientist.club/tales/xxx/",
+    "https://dev.to/bbt-hi/claude-braaujr-men-kyaa-kr-sktaa-hai-aur-kyaa-nhiin-osfoundry-kii-ejentt-braaujr-skriin-se-smjhen-10jg",
+    "https://dev.to/bbt-ko/claudeege-beuraujeoreul-matgimyeon-eodiggaji-halgga-osfoundry-eijeonteu-beuraujeo-hwamyeoneuro-jeongrihaessda-5a7f",
+    "https://dev.to/cyraops/fourteen-patches-later-fail-open-ci-actions-mcp-rug-pulls-and-truncated-eip-1559-envelopes-216d",
+    "https://github.com/SurmountSystems/specs/issues/5",
+    "https://github.com/mt-learns/mengty-learns/issues/22",
+    "https://github.com/hassaku63/autopractices/issues/844",
+    "https://discourse.ubuntu.com/t/early-preview-post-quantum-cryptography-ppa-for-ubuntu-24-04-lts-noble/93084",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "https://9to5linux.com/openssh-10-7-is-out-with-security-fixes-post-quantum-cryptography-enhancements"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
