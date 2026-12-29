@@ -1,5 +1,5 @@
 {
-  "cycles": 30,
+  "cycles": 31,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -179,7 +179,12 @@
     "https://github.com/genesis-agents/insight-tree/issues/277",
     "https://github.com/genesis-agents/insight-tree/issues/273",
     "https://github.com/genesis-agents/insight-tree/issues/270",
-    "https://github.com/cxp-oss/cxp"
+    "https://github.com/cxp-oss/cxp",
+    "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+    "https://github.com/cbomkit/cbomkit/issues/504",
+    "https://github.com/anattix/munio/issues/226",
+    "https://github.com/aangwijaya/zweihander/issues/283",
+    "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
