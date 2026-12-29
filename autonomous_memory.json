@@ -1,5 +1,5 @@
 {
-  "cycles": 31,
+  "cycles": 32,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -184,7 +184,15 @@
     "https://github.com/cbomkit/cbomkit/issues/504",
     "https://github.com/anattix/munio/issues/226",
     "https://github.com/aangwijaya/zweihander/issues/283",
-    "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/"
+    "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+    "https://dev.to/smartkamel/building-a-solana-risk-guardrail-and-backtesting-terminal-with-node-coingecko-and-mainnet-rpc-1p00",
+    "https://dev.to/solstackxyz/transaction-results-in-an-account-with-insufficient-funds-for-rent-what-accountindex-tells-you-4h9d",
+    "https://foal.neocities.org/post/llm_programming",
+    "https://github.com/Huc06/solana_agent_city/issues/123",
+    "https://github.com/root643/unsolo-key/issues/2",
+    "https://github.com/timfpark/collective/issues/541",
+    "https://github.com/MarulaHQ/marula-core/issues/571",
+    "https://linuxiac.com/openssh-10-7-released-with-an-unprecedented-number-of-bug-fixes/"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
