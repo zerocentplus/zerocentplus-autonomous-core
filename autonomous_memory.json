@@ -1,5 +1,5 @@
 {
-  "cycles": 35,
+  "cycles": 36,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -205,7 +205,14 @@
     "https://github.com/lalalune/hyperliquid-source/issues/3908",
     "https://github.com/Cantara/whydah-pqc-verify/issues/5",
     "https://github.com/bug-ops/pyhdb-rs/issues/592",
-    "https://github.com/kmiya-culti/RLogin/issues/171"
+    "https://github.com/kmiya-culti/RLogin/issues/171",
+    "https://dev.to/vsynary/counting-owners-instead-of-domains-moved-microsoft-from-fourth-to-second-4bbk",
+    "https://dev.to/edwin777/my-physics-dig-tower-kept-collapsing-on-its-own-fix-blocks-stay-static-until-their-support-is-pif",
+    "https://github.com/stacklok/toolhive-catalog/issues/2379",
+    "https://github.com/LFDT-ProofOfControl/ov-poc-standard/issues/223",
+    "https://github.com/logos-co/anoncomms-pm/issues/122",
+    "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
