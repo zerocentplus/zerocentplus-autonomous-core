@@ -1,5 +1,5 @@
 {
-  "cycles": 34,
+  "cycles": 35,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -199,7 +199,13 @@
     "https://wakefield.co/research/glibc-local-privilege-escalation",
     "https://github.com/iceroot-network/heartwood-core/issues/420",
     "https://github.com/BreachSAFE/qureddy/issues/2104",
-    "https://github.com/omawarden/home/issues/50"
+    "https://github.com/omawarden/home/issues/50",
+    "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+    "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+    "https://github.com/lalalune/hyperliquid-source/issues/3908",
+    "https://github.com/Cantara/whydah-pqc-verify/issues/5",
+    "https://github.com/bug-ops/pyhdb-rs/issues/592",
+    "https://github.com/kmiya-culti/RLogin/issues/171"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
