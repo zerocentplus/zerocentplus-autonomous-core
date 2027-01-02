@@ -1,5 +1,5 @@
 {
-  "cycles": 44,
+  "cycles": 45,
   "best_topics": [
     "Solana rent optimization",
     "Browser reflex mini-games",
@@ -248,7 +248,14 @@
     "https://github.com/ontola/atomic-server/issues/3444",
     "https://github.com/fergdlt-ag/lumbre/issues/157",
     "https://github.com/alphaonedev/ai-memory-mcp/issues/10886",
-    "https://github.com/osmund-os/osmund/issues/237"
+    "https://github.com/osmund-os/osmund/issues/237",
+    "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "https://dev.to/hacksgr/binance-suspends-cryptocurrency-transfers-due-to-cyberattack-on-relay-protocol-3co",
+    "https://dev.to/port/what-makes-monad-different-228d",
+    "https://github.com/electerm/electerm/issues/5298",
+    "https://github.com/marmotdata/marmot/issues/419",
+    "https://github.com/anomalyco/blood/issues/15460",
+    "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
   ],
   "strategy_notes": "Focus on high-engagement developer discussions, interactive tools, and viral mini-games."
 }
